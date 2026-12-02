@@ -40,7 +40,7 @@ flowchart TB
 Solid arrows show operational connections. Dotted arrows show guidance, navigation, or support.
 
 
-Workspace policies and STE writing rules apply to all nine core repositories. The manifest lists all nine.
+Workspace policies and STE writing rules apply to all ten core repositories. The manifest lists all ten.
 
 # ASD-STE100 writing skill
 
